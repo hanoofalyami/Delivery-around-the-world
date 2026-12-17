@@ -9,10 +9,10 @@ An interactive 3-page Power BI dashboard analyzing **8,000 orders** across **12 
 ![Sales View](https://github.com/hanoofalyami/Delivery-around-the-world/blob/c3b1f7a70e6ea4a6ecca4c542db954755c629080/jpg/Delivery%20app_page-Sales.jpg)
 
 ### Customer View
-![Customer View]([assets/customer_view.png](https://github.com/hanoofalyami/Delivery-around-the-world/blob/e12006ea9216a9e0eef96c588f4f0b75c4d9e05b/jpg/Delivery%20app_page-Customers.jpg))
+![Customer View]([assets/customer_view.png](https://github.com/hanoofalyami/Delivery-around-the-world/blob/e12006ea9216a9e0eef96c588f4f0b75c4d9e05b/jpg/Delivery%20app_page-Customers.jpg)
 
 ## Delivery View
-![Delivery View]([assets/delivery_view.png](https://github.com/hanoofalyami/Delivery-around-the-world/blob/e12006ea9216a9e0eef96c588f4f0b75c4d9e05b/jpg/Delivery%20app_page-Delivey.jpg))
+![Delivery View]([assets/delivery_view.png](https://github.com/hanoofalyami/Delivery-around-the-world/blob/e12006ea9216a9e0eef96c588f4f0b75c4d9e05b/jpg/Delivery%20app_page-Delivey.jpg)
 
 ## ❓ Business Questions
 
