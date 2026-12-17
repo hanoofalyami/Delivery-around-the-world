@@ -8,11 +8,11 @@ An interactive 3-page Power BI dashboard analyzing **8,000 orders** across **12 
 ### Sales View
 ![Sales View](https://github.com/hanoofalyami/Delivery-around-the-world/blob/c3b1f7a70e6ea4a6ecca4c542db954755c629080/jpg/Delivery%20app_page-Sales.jpg)
 
-## Customer View
-![Customer View](assets/customer_view.png)
+### Customer View
+![Customer View]([assets/customer_view.png](https://github.com/hanoofalyami/Delivery-around-the-world/blob/e12006ea9216a9e0eef96c588f4f0b75c4d9e05b/jpg/Delivery%20app_page-Customers.jpg))
 
 ## Delivery View
-![Delivery View](assets/delivery_view.png)
+![Delivery View]([assets/delivery_view.png](https://github.com/hanoofalyami/Delivery-around-the-world/blob/e12006ea9216a9e0eef96c588f4f0b75c4d9e05b/jpg/Delivery%20app_page-Delivey.jpg))
 
 ## ❓ Business Questions
 
@@ -54,16 +54,10 @@ An interactive 3-page Power BI dashboard analyzing **8,000 orders** across **12 
 * *Heavy Rain / Storm* averages 24.1 min vs. 16.0 min in *Clear* weather (+51%).
 * *Peak* hours average 20.5 min vs. 14.9 min off-peak (+38%).
 
-## 💡 Insights & Recommendations
-
-1. **Plan for storms and peak hours.** Delivery is slower in both, and the average rating falls from 4.27 in clear weather to 3.86 in heavy storms. Consider extra courier capacity and earlier delay notifications.
-2. **Look into the app rating gap.** App orders make up 66% of volume but rate lower than dine-in. Delivery time and packaging are worth investigating.
-3. **Value high spenders.** *High-Roller-Gourmet* orders average about 6.3× those of *Budget-Saver*. A targeted loyalty offer could be tested.
 
 ## 🛠️ Tools
 
-* Power BI
-* DAX
+* Power BI(DAX)
 
 ## 📁 Data
 
