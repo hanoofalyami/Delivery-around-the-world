@@ -5,7 +5,7 @@ An interactive 3-page Power BI dashboard analyzing **8,000 orders** across **12 
 ## 📊 Dashboard Preview
 
 
-## Sales View
+### Sales View
 ![Sales View](https://github.com/hanoofalyami/Delivery-around-the-world/blob/c3b1f7a70e6ea4a6ecca4c542db954755c629080/jpg/Delivery%20app_page-Sales.jpg)
 
 ## Customer View
