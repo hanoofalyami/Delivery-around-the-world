@@ -23,7 +23,7 @@ An interactive 3-page Power BI dashboard analyzing **8,000 orders** across **12 
 
 ## 📈 Sales View
 
-| Total Orders | Gross Revenue | Net Revenue | Total Discount | AOV |
+| Total Orders | Gross Revenue | Net Revenue | Total Discount | AVG Order Value |
 | :---: | :---: | :---: | :---: | :---: |
 | 8,000 | $289.18K | $238.85K | $26.63K | $29.86 |
 
